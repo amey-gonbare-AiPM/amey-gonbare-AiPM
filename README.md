@@ -35,13 +35,12 @@ My GitHub isn't just about code—it's a repository of **Product Requirement Doc
 
 *As a PM on GitHub, I use repositories to document end-to-end product lifecycles—from problem discovery to MVP launch.*
 
-#### 1. 📱 [Project Name 1: e.g., FinTrack - Expense Splitter for Students]
-> **Problem:** College students struggle to track shared micro-expenses seamlessly without awkward follow-ups.  
-> **Solution:** Designed a UPI-integrated automated bill-splitting MVP with smart nudges.
-- 📄 **[Read the PRD & User Research](./link-to-repo-or-doc)**
-- 🎨 **[View Interactive Figma Prototype](./link-to-figma)**
-- 💻 **[Explore MVP Code / Live Demo](./link-to-repo)**
-- 📈 **Key Metric Targeted:** Reduce settlement time by 40% & increase weekly retention.
+#### 1. 📱 [Smart Spend Coach — PhonePe]
+> **Problem:** help users make informed spending decisions and reduce unnecessary expenses.  
+> **Solution:** PhonePe aims to explore an AI-powered Smart Spend Coach that analyzes users’ transaction patterns to identify potentially avoidable expenses, such as excessive food delivery spending or unused recurring subscriptions. It provides personalized, actionable nudges.
+- 📄 **[Read the Research, Persona & Feature PRD](https://docs.google.com/document/d/1u-x6hB1xcrts94wN0DgggQ3Ec8iPpE5uEcDug_GsbRM/edit?tab=t.0)**
+- 🎨 **[View Interactive Figma Prototype, Usability Validation & Pricing](https://docs.google.com/document/d/1u-x6hB1xcrts94wN0DgggQ3Ec8iPpE5uEcDug_GsbRM/edit?tab=t.5uleuok4ttoe)**
+- 💻 **[Growth Funnel Diagnostic, Experiment Design & AI Evaluation Plan](https://docs.google.com/document/d/1u-x6hB1xcrts94wN0DgggQ3Ec8iPpE5uEcDug_GsbRM/edit?tab=t.e2z53rr8z5pn)**
 
 #### 2. 🔍 [Product Teardown: e.g., Improving Onboarding Flow for Spotify / Zepto]
 > **Objective:** Identify friction points in the first-time user experience (FTUE) and propose data-backed UI/UX improvements.
